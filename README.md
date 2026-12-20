@@ -17,7 +17,7 @@
 
 
 <table>
-<tr><td><b>관심 분야</b></td><td>풀스택 · AI/LLM · 백엔드 · TypeScript · Python · JavaScript</td></tr><tr><td><b>자격증</b></td><td>CLF-C02 (AWS Certified Cloud Practitioner)</td></tr><tr><td><b>강점</b></td><td><ul><li>공개 저장소 27개를 통한 실전 경험</li><li>TypeScript, Python, JavaScript 기반 제품 개발 경험</li></ul></td></tr><tr><td><b>현재 집중하는 것</b></td><td><ul><li>풀스택 프로젝트 진행 중</li><li>AI/LLM 프로젝트 진행 중</li></ul></td></tr></table>
+<tr><td><b>관심 분야</b></td><td>풀스택 · 백엔드 · AI/LLM · TypeScript · Python · JavaScript</td></tr><tr><td><b>자격증</b></td><td>CLF-C02 (AWS Certified Cloud Practitioner)</td></tr><tr><td><b>강점</b></td><td><ul><li>공개 저장소 27개를 통한 실전 경험</li><li>TypeScript, Python, JavaScript 기반 제품 개발 경험</li></ul></td></tr><tr><td><b>현재 집중하는 것</b></td><td><ul><li>풀스택 프로젝트 진행 중</li><li>백엔드 프로젝트 진행 중</li></ul></td></tr></table>
 
 <br>
 
@@ -42,7 +42,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hongseongug812-ui/acp-hub">acp-hub</a></h3>
-      <p>ACP Hub는 Claude Code, Codex 등 여러 AI 에이전트를 통합 관리하는 개인용 데스크톱 AI 스튜디오입니다. 이 시스템은 멀티 에이전트 오케스트레이션 기능과 SQLite FTS5를 활용한 자가 발전 지식 검색 엔진을 핵심 기능으로 제공합니다. Electron, TypeScript, Three.js 등의 기술 스택을 기반으로 3D 워크스페이스와 GitHub 저장소 시각화 기능을 구현하며, 로컬 LLM 및 오프라인 음성 기능을 지원합니다.</p>
+      <p>ACP Hub는 Claude Code, Codex 등 여러 AI 에이전트를 통합 관리하는 개인용 데스크톱 워크스페이스를 제공하는 AI 에이전트 스튜디오입니다. 이 시스템은 ACP 및 MCP 프로토콜을 활용하여 파일 처리, 터미널 실행, macOS 제어 기능을 통합하며, 멀티 에이전트 협업 파이프라인과 SQLite FTS5를 이용한 자가 발전 지식베이스 기능을 핵심으로 합니다. Electron, TypeScript, Three.js 등의 기술 스택을 사용하며, Three.js 기반의 3D 환경과 로컬 LLM, 음성 기능을 지원합니다.</p>
       <p>
 <img src="https://img.shields.io/badge/-TypeScript-333333?style=flat-square" alt="TypeScript">        <img src="https://img.shields.io/github/stars/hongseongug812-ui/acp-hub?style=flat-square&label=%E2%98%85&color=00e01a&labelColor=333333" alt="stars">
         <img src="https://img.shields.io/github/last-commit/hongseongug812-ui/acp-hub?style=flat-square&label=updated&color=00e01a&labelColor=333333" alt="last commit">
