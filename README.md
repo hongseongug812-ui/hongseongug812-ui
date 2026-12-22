@@ -42,7 +42,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hongseongug812-ui/acp-hub">acp-hub</a></h3>
-      <p>ACP Hub는 여러 코딩 및 비서 에이전트(Claude Code, Codex 등)를 통합하여 관리하는 개인 AI 에이전트 스튜디오입니다. ACP와 MCP 프로토콜을 내장하여 파일 처리, 터미널 실행, macOS 제어 등을 통합하며, 협업 회의 모드와 자가 학습 엔진을 통해 지식 기반을 자율적으로 발전시킵니다. Three.js 기반의 3D 워크스페이스와 로컬 LLM, 오프라인 음성 기능을 활용한 하이브리드 제어 능력이 특징입니다.</p>
+      <p>ACP Hub는 Claude Code, Codex 등 여러 코딩 에이전트를 통합하여 관리하는 개인 AI 에이전트 스튜디오입니다. 이 시스템은 멀티 에이전트 협업 파이프라인과 SQLite FTS5 기반의 자가 발전 뇌 DB를 통해 지식을 수집하고 작업 규칙을 합성합니다. Electron, TypeScript, Three.js 등의 기술 스택을 사용하여 3D 워크스페이스와 자연어 제어를 지원합니다.</p>
       <p>
 <img src="https://img.shields.io/badge/-TypeScript-333333?style=flat-square" alt="TypeScript">        <img src="https://img.shields.io/github/stars/hongseongug812-ui/acp-hub?style=flat-square&label=%E2%98%85&color=00e01a&labelColor=333333" alt="stars">
         <img src="https://img.shields.io/github/last-commit/hongseongug812-ui/acp-hub?style=flat-square&label=updated&color=00e01a&labelColor=333333" alt="last commit">
